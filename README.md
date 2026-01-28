@@ -10,7 +10,7 @@ This project validates the core functionality of a BankAccount class by writing 
 
    mvn test
 
-## The Logic (How you thought)
+## The Logic 
 I chose a unit testing approach using JUnit 5 because it is the industry-standard framework for testing Java applications and clearly demonstrates testing fundamentals.
 
 I focused on testing the most critical behaviors of the BankAccount class:
